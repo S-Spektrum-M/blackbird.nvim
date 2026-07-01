@@ -21,6 +21,8 @@ A colorscheme for Neovim.
 
 -   `blackbird`: A dark theme.
 -   `whitebird`: A light theme.
+-   `afterhours`: A warm, smoky cigar lounge & jazz club theme.
+    - note: this is unrelated for the most part, just wanted to reuse the coloring elements.
 
 ## Screenshots
 
@@ -45,6 +47,8 @@ A colorscheme for Neovim.
         vim.cmd.colorscheme("blackbird")
         -- whitebird
         vim.cmd.colorscheme("whitebird")
+        -- afterhours
+        vim.cmd.colorscheme("afterhours")
     end
 }
 ```
