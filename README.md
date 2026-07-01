@@ -25,6 +25,7 @@ A colorscheme for Neovim.
 These are unrelated (just wanted to reuse the keywords):
 -   `afterhours`: A warm, smoky cigar lounge & jazz club theme.
 -   `gotham`: A cold, industrial, rain-slicked theme inspired by Gotham City.
+-   `mauna_loa`: An aggressive, elemental, high-contrast theme of volcanic ash and molten magma.
 
 ## Screenshots
 
@@ -53,6 +54,8 @@ These are unrelated (just wanted to reuse the keywords):
         vim.cmd.colorscheme("afterhours")
         -- gotham
         vim.cmd.colorscheme("gotham")
+        -- mauna_loa
+        vim.cmd.colorscheme("mauna_loa")
     end
 }
 ```
