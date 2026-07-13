@@ -10,7 +10,7 @@ vim.g.colors_name = 'blackbird'
 local colors = {
     -- Background colors
     bg = {
-        base = '#0d0d0d',      -- Pure black base
+        base = '#000000',      -- Pure black base
         alt = '#1a1a1a',       -- Slightly lighter background
         highlight = '#262626',  -- Highlight background
         visual = '#333333',     -- Visual selection
