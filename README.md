@@ -1,4 +1,4 @@
-# blackbird.nvim
+# gotham (blackbird.nvim)
 
 
 
@@ -6,7 +6,7 @@
                  .         ▗▄▄▖  ▗▄▄▖          .
                 //         ▐▌ ▐▌ ▐▌ ▐▌         \\
                //          ▐▛▀▚▖ ▐▛▀▚▖          \\
-              //           ▐▙▄▞▘ ▐▙▄▞▘           \\
+              //           ▐▙▄▞☖ ▐▙▄▞☖           \\
              //                _._                \\
           .---.              .//|\\.              .---.
 ________ / .-. \_________..-~ _.-._ ~-..________ / .-. \_________
@@ -19,23 +19,7 @@ ________ / .-. \_________..-~ _.-._ ~-..________ / .-. \_________
 
 A colorscheme for Neovim.
 
--   `blackbird`: A dark theme.
--   `whitebird`: A light theme.
-
-These are unrelated (just wanted to reuse the keywords):
--   `afterhours`: A warm, smoky cigar lounge & jazz club theme.
 -   `gotham`: A cold, industrial, rain-slicked theme inspired by Gotham City.
--   `mauna_loa`: An aggressive, elemental, high-contrast theme of volcanic ash and molten magma.
-
-## Screenshots
-
-### blackbird
-
-![blackbird screenshot](pictures/blackbird_ss.png)
-
-### whitebird
-
-![whitebird screenshot](pictures/whitebird_ss.png)
 
 ## Installation and Usage
 
@@ -46,16 +30,7 @@ These are unrelated (just wanted to reuse the keywords):
     lazy = false,
     priority = 1000,
     config = function()
-        -- blackbird
-        vim.cmd.colorscheme("blackbird")
-        -- whitebird
-        vim.cmd.colorscheme("whitebird")
-        -- afterhours
-        vim.cmd.colorscheme("afterhours")
-        -- gotham
         vim.cmd.colorscheme("gotham")
-        -- mauna_loa
-        vim.cmd.colorscheme("mauna_loa")
     end
 }
 ```
